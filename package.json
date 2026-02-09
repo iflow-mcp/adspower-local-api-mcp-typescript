@@ -1,10 +1,10 @@
 {
-  "name": "local-api-mcp-typescript",
+  "name": "@iflow-mcp/adspower-local-api-mcp-typescript",
   "version": "1.0.6",
   "main": "index.js",
   "type": "commonjs",
   "bin": {
-    "adspower-local-api-mcp": "./build/index.js"
+    "iflow-mcp-adspower-local-api-mcp-typescript": "./build/index.js"
   },
   "scripts": {
     "build": "tsc",
@@ -30,6 +30,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.13.13",
+    "esbuild": "^0.27.3",
     "typescript": "^5.8.2"
   },
   "engines": {
